@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "vcalles@gmail.com",
+                "Name": "Victor Calles"
+            }
+        ],
+        "Category": "Plasma 6.0 theme",
+        "Description": "Aqua Dark",
+        "EnabledByDefault": true,
+        "Id": "Aqua-Dark",
+        "License": "GPL-3.0",
+        "Name": "Aqua-Dark",
+        "Version": "1.2",
+        "Website": ""
+    },
+    "X-Plasma-API": "5.0"
+}
