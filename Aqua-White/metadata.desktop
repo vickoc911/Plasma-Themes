@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Aqua-White
+X-KDE-PluginInfo-Author=Vicko
+X-KDE-PluginInfo-Email=vcalles@gmail.com
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-PluginInfo-License=GPL3.0
+X-KDE-PluginInfo-Name=Aqua-White
+X-KDE-PluginInfo-Version=1.2
+X-KDE-PluginInfo-Website=
+
+[BlurBehindEffect]
+enabled=true
+
